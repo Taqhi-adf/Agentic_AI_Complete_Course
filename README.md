@@ -3,7 +3,8 @@
 
 A practical, hands-on engineering roadmap taking you from Python fundamentals to real-world autonomous AI agents, multi-agent systems, Model Context Protocol (MCP), and production deployment—running **100% locally** without paid APIs.
 
----
+<img width="1672" height="941" alt="image1" src="https://github.com/user-attachments/assets/c9ae27d7-d4ac-4ad7-9d8a-7a03ed045ddd" />
+
 
 ## 🎯 Course Objective
 
@@ -105,8 +106,8 @@ ollama pull qwen3:4b
 ollama run qwen3:4b
 
 ```
+<img width="900" height="600" alt="image2" src="https://github.com/user-attachments/assets/7b43afb4-3c06-4d60-830c-4ed0831ff2f7" />
 
----
 
 ## 3. Level 1 – Python Fundamentals for Agents
 
@@ -268,6 +269,7 @@ while True:
     })
 
 ```
+<img width="1280" height="720" alt="image3" src="https://github.com/user-attachments/assets/4ce59b2e-3afd-420b-a089-b0ebadd9d952" />
 
 ### Code 6: System Prompt Engineering
 
@@ -401,6 +403,7 @@ print(agent("check weather"))
 print(agent("database"))
 
 ```
+<img width="1200" height="800" alt="image4" src="https://github.com/user-attachments/assets/e61aa395-7d8d-48b7-ad50-8c1fede0b48f" />
 
 #### Essential Agent Toolset
 
@@ -493,6 +496,7 @@ connection.close()
 **Memory Architecture Topics:** Conversation buffer memory, persistent SQL storage, episodic vs. semantic memory, vector memory, summarization, and data privacy/expiration.
 
 ---
+<img width="2559" height="1397" alt="image5" src="https://github.com/user-attachments/assets/637ba442-e9a3-4cd2-a4e2-d7a43d922b28" />
 
 ## 7. Level 5 – Planning, Reasoning & ReAct Agents
 
@@ -1102,6 +1106,7 @@ with ThreadPoolExecutor(max_workers=2) as executor:
 > **Hardware Note:** On 8 GB RAM machines, keep `max_workers=1` or run sequentially first, as concurrent local LLM inference increases memory pressure.
 
 ---
+<img width="750" height="496" alt="image6" src="https://github.com/user-attachments/assets/bcaefefe-bc5a-4ebe-99ac-2a62182abee3" />
 
 ## 12. Level 10 – Model Context Protocol (MCP)
 
